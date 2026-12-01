@@ -1,0 +1,147 @@
+{
+  "profile": {
+    "fullName": "Yustinus Rahman Christianto, A.Md.RO.",
+    "shortName": "Yustinus R. Christianto",
+    "role": "Refraksi Optisi (Optometrist)",
+    "location": "Surabaya, Jawa Timur",
+    "birthInfo": "28 Juni 1998",
+    "phoneDisplay": "0856-5556-6092",
+    "whatsappNumber": "6285655566092",
+    "email": "yustinuschristian98@gmail.com",
+    "strNumber": "JJ00000761137526",
+    "strStatus": "Berlaku Seumur Hidup",
+    "organization": "Anggota Aktif Ikatan Refraksionis Optisien Indonesia (IROPIN)",
+    "education": "Diploma III (D3) Refraksi Optisi — Akademi Refraksi Optisi (ARO) Surabaya (Lulus: Oktober 2021)",
+    "experienceBadge": "4+ Tahun Pengalaman Ritel Optik",
+    "summary": "Refraksi Optisi berlisensi (STR Seumur Hidup) dengan pengalaman lebih dari 4 tahun di industri ritel optik. Terampil dalam melakukan pemeriksaan refraksi mata secara akurat (objektif maupun subjektif), memberikan konsultasi pemilihan lensa dan bingkai (frame) sesuai kebutuhan visual pasien, serta penyetelan (fitting) kacamata. Memiliki orientasi tinggi terhadap kepuasan pelanggan, ketelitian klinis, dan pencapaian target penjualan gerai.",
+    "photoPath": "profile-photo.jpg",
+    "cvPdfPath": "CV_Yustinus_Rahman_Christianto_RO-v4.pdf"
+  },
+  "whatsappOptions": [
+    {
+      "id": 1,
+      "audience": "HRD & Rekrutmen",
+      "label": "Ketersediaan Posisi Refraksi Optisi",
+      "question": "Apakah saat ini tersedia posisi Refraksi Optisi di klinik atau gerai optik Anda?",
+      "templateMessage": "Halo Yustinus, perkenalkan saya [Nama HRD] dari [Nama Klinik/Optik]. Apakah saat ini tersedia peluang atau posisi Refraksi Optisi yang sesuai dengan latar belakang STR Seumur Hidup & pengalaman ritel optik Anda?"
+    },
+    {
+      "id": 2,
+      "audience": "HRD & Rekrutmen",
+      "label": "Undangan & Jadwal Interview",
+      "question": "Kapan waktu yang tepat untuk menjadwalkan sesi wawancara (online maupun tatap muka)?",
+      "templateMessage": "Halo Yustinus, saya [Nama HRD] dari [Nama Perusahaan/Optik]. Kami tertarik dengan profil Anda dan ingin mengundang sesi wawancara kerja. Kapan waktu yang tepat bagi Anda untuk menjadwalkan wawancara?"
+    },
+    {
+      "id": 3,
+      "audience": "HRD & Rekrutmen",
+      "label": "Kesiapan Penempatan & Bergabung",
+      "question": "Bagaimana kesiapan penempatan di Surabaya/area lain dan waktu mulai bergabung?",
+      "templateMessage": "Halo Yustinus, saya [Nama HRD] dari [Nama Perusahaan/Optik]. Boleh kami mengetahui kesiapan penempatan kerja (Surabaya atau area lain) serta perkiraan waktu mulai bergabung?"
+    },
+    {
+      "id": 4,
+      "audience": "HRD & Rekrutmen",
+      "label": "Verifikasi STR Seumur Hidup & IROPIN",
+      "question": "Bagaimana informasi verifikasi STR Seumur Hidup (JJ00000761137526) & keanggotaan IROPIN?",
+      "templateMessage": "Halo Yustinus, kami dari tim HRD/Rekrutmen [Nama Perusahaan/Optik]. Terkait proses administrasi rekrutmen, bagaimana informasi verifikasi STR Seumur Hidup (No: JJ00000761137526) dan keanggotaan aktif IROPIN?"
+    },
+    {
+      "id": 5,
+      "audience": "Konsultasi Klinis & Optik",
+      "label": "Pemeriksaan Refraksi & Visus Mata",
+      "question": "Bagaimana alur pemeriksaan refraksi subjektif/objektif, binocular balance, & uji visus?",
+      "templateMessage": "Halo Yustinus, saya ingin berkonsultasi mengenai pemeriksaan refraksi mata (subjektif/objektif), binocular balance, serta uji penglihatan jauh & dekat."
+    },
+    {
+      "id": 6,
+      "audience": "Konsultasi Klinis & Optik",
+      "label": "Pemilihan Lensa, PD, Fitting Height & Frame",
+      "question": "Bagaimana konsultasi lensa (progresif, anti-radiasi, photochromic), PD, & penyetelan frame?",
+      "templateMessage": "Halo Yustinus, saya ingin berkonsultasi mengenai pilihan lensa (progresif, anti-radiasi, photochromic), pengukuran PD / fitting height, dan penyetelan bingkai kacamata."
+    },
+    {
+      "id": 7,
+      "audience": "Konsultasi Klinis & Optik",
+      "label": "Fitting Lensa Kontak (Softlens)",
+      "question": "Apakah bisa berkonsultasi tentang fitting lensa kontak (softlens) & penanganan keluhan dasar?",
+      "templateMessage": "Halo Yustinus, saya ingin berkonsultasi terkait contact lens fitting (softlens), edukasi pemakaian, serta penanganan keluhan dasar pengguna."
+    },
+    {
+      "id": 8,
+      "audience": "Konsultasi Operasional Ritel & QC",
+      "label": "QC Lensmeter, Rekam Medis & Operasional Gerai",
+      "question": "Bagaimana praktik QC pesanan lab dengan lensmeter, rekam medis optik, & target ritel?",
+      "templateMessage": "Halo Yustinus, saya ingin berdiskusi mengenai Quality Control (QC) lensmeter, administrasi rekam medis optik, serta pengelolaan operasional ritel optik."
+    }
+  ],
+  "skills": [
+    {
+      "group": "Pemeriksaan & Klinis",
+      "items": [
+        "Refraksi Subjektif & Objektif",
+        "Binocular Balance",
+        "Uji Penglihatan Jauh & Dekat",
+        "Contact Lens Fitting (Softlens)",
+        "Edukasi Pemakaian & Penanganan Keluhan Dasar"
+      ]
+    },
+    {
+      "group": "Instrumentasi Optik",
+      "items": [
+        "Autorefractometer",
+        "Phoropter",
+        "Trial Lens Set",
+        "Lensmeter (Manual & Digital)",
+        "Pupilometer",
+        "Keratometer",
+        "Slit Lamp (dasar)"
+      ]
+    },
+    {
+      "group": "Dispensing & Workshop",
+      "items": [
+        "Analisis & Pembacaan Resep",
+        "Pengukuran PD & Fitting Height",
+        "Desain Lensa Progresif",
+        "Penyetelan & Reparasi Ringan Bingkai (Frame Adjustment)"
+      ]
+    },
+    {
+      "group": "Pelayanan & Operasional Ritel",
+      "items": [
+        "Konsultasi Produk Optik",
+        "Customer Service Excellence",
+        "Quality Control (QC) Pesanan Lab",
+        "Administrasi Rekam Medis Optik",
+        "Manajemen Inventaris"
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "role": "Refraksi Optisi",
+      "company": "Optik JM Top - Surabaya",
+      "period": "Februari 2025 - Februari 2026",
+      "badge": "STR Aktif • Berlaku Seumur Hidup • Klinis & Ritel (Refraksi, Fitting & QC)",
+      "highlights": [
+        "Melakukan pemeriksaan refraksi mata menyeluruh menggunakan Autorefractometer, Trial Lens Set, dan Phoropter untuk menentukan ukuran resep kacamata maupun lensa kontak yang presisi.",
+        "Memberikan edukasi serta rekomendasi jenis lensa (progresif, anti-radiasi, photochromic, dll.) dan pemilihan bingkai ergonomis sesuai bentuk wajah dan aktivitas pelanggan.",
+        "Melakukan pengukuran titik fokus (Pupillary Distance / PD dan Fitting Height), penyetelan (alignment), serta perbaikan ringan kacamata untuk kenyamanan maksimal pengguna.",
+        "Memastikan kelengkapan administrasi resep, pencatatan rekam medis optik pelanggan, dan menjaga standar kualitas produk sebelum diserahkan kepada konsumen."
+      ]
+    },
+    {
+      "role": "Refraksi Optisi",
+      "company": "PT Inti Citra Agung (Optik Melawai)",
+      "period": "Oktober 2021 - Oktober 2024",
+      "badge": "Ritel Optik Nasional • Klinis, Konsultasi & Operasional Gerai",
+      "highlights": [
+        "Menangani pemeriksaan mata harian sesuai standar pelayanan ritel optik nasional, meliputi pemeriksaan visus, kelainan refraksi (miopia, hipermetropia, astigmatisma, presbiopia), dan fitting lensa kontak.",
+        "Berperan aktif dalam konsultasi produk optik premium dan memberikan solusi penglihatan yang dipersonalisasi bagi pelanggan dari berbagai segmen usia.",
+        "Melakukan quality control (pengecekan lensa dengan Lensmeter) atas pesanan kacamata dari laboratorium sebelum proses serah terima kepada pelanggan.",
+        "Berkolaborasi dengan tim penjualan gerai dalam menjaga display produk, mengelola stok bingkai/lensa kontak, serta mencapai target operasional cabang."
+      ]
+    }
+  ]
+}
